@@ -1,46 +1,70 @@
 # Chatter Box – Chat Application
 
+A simple, modern and user-friendly chat application project designed with an attractive interface and an easy-to-use layout.
+
 ## About the Project
 
-**Chatter Box** is a simple, modern, and user-friendly chat application designed with an attractive interface. It provides an engaging platform where users can communicate through an interactive chat-based layout.
+**Chatter Box** is a chat application project created to provide a smooth and engaging chatting experience. It focuses on a clean interface, simple navigation and user-friendly design.
 
-The application focuses on delivering a smooth, simple, and enjoyable chatting experience with a clean and visually appealing design.
+The project includes wireframe designs and reusable components to organize the application structure.
 
 ## Features
 
-- Attractive and modern user interface
-- Interactive chat-based layout
-- Clean and user-friendly design
-- Simple and easy navigation
-- Responsive application layout
-- Smooth user experience
+- Simple and user-friendly interface
+- Clean and modern design
+- Easy navigation
+- Organized component structure
+- Chat application wireframe
+- Responsive design approach
 
-## Project Objective
+## Project Structure
 
-The main objective of Chatter Box is to develop a simple and interactive chat application that offers users a convenient platform for communication.
+```text
+Chatter-Box----Chat-Application/
+│
+├── components/
+│
+├── wireframe/
+│
+└── README.md
+```
+
+## Project Folders
+
+**components/**
+
+Contains the components created for the chat application.
+
+**wireframe/**
+
+Contains the wireframe designs and layout ideas for the application.
 
 ## Technologies Used
 
-- **HTML** – Structure of the application
-- **CSS** – Styling and designing the interface
-- **JavaScript** – Interactive functionality
+- HTML
+- CSS
+- JavaScript
+- Figma
+
+## Objectives
+
+- To design a simple and interactive chat application.
+- To understand component-based organization.
+- To create a clean and user-friendly interface.
+- To improve front-end development skills.
 
 ## Future Enhancements
 
-- User registration and login
+- User authentication
 - Real-time messaging
-- Group chat functionality
-- Message history
-- User profile management
+- User profiles
+- Group conversations
+- Message notifications
 
-## Project Details
+## Author
 
-- **Project Name:** Chatter Box
-- **Project Type:** Chat Application
-- **Repository Name:** Chatter-Box-Chat-Application
+**Sibiral Ruban**
 
----
+GitHub: [sibiralruban2007-creator](https://github.com/sibiralruban2007-creator)
 
-If you like this project, consider giving the repository a star!
-
-**Thank you for visiting Chatter Box!**
+Repository: [Chatter Box – Chat Application](https://github.com/sibiralruban2007-creator/Chatter-Box----Chat-Application)
